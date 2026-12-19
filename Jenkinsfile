@@ -3,7 +3,7 @@ pipeline {
 	stages {
 		stage("Fetch code"){
 			steps{
-			git branch : 'main', url : https://github.com/vobm2408-code/project2.git	
+			git branch : 'main', url : 'https://github.com/vobm2408-code/project2.git'	
 }
 }
 

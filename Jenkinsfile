@@ -30,7 +30,7 @@ stage("Push image to Docker Hub"){
 
 stage("Update image to minikube"){
                         steps{
-			sh 'kubectl set image deployment proj1 project2=bdakadamat/project2:${BUILD_NUMBER}'
+			sh 'kubectl set image deployment proj2 project2=bdakadamat/project2:${BUILD_NUMBER}'
 
 }
 }
